@@ -1,0 +1,12 @@
+{
+ "id": "20261220-230034-052d6104",
+ "at": "2026-12-20T23:00:34+05:30",
+ "by": "owner",
+ "picked_up": false,
+ "kind": "task",
+ "via": "chat",
+ "to": "guardian",
+ "title": "Board ke purane/duplicate kaam ki list",
+ "text": "Board ke sabhi abhi khule kaam dekhein. Jo kaam purane ho chuke hain ya duplicate lagte hain, unki chhoti list `out/guardian/` mein banayein; har item ke saath chhota sa kaaran dein. Sirf review aur list banani hai—board par koi kaam band, edit ya change na karein.\n\nFounder ke apne shabd (chat): \"Setup test (Claude): Guardian desk ko board par ek task do: board ke wo kaam dhoondho jo purane ya duplicate ho chuke hain, aur unki chhoti list out/guardian/ mein banao. Kuch band ya change mat karo.\"",
+ "priority": "normal"
+}
