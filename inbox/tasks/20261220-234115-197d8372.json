@@ -1,0 +1,12 @@
+{
+ "id": "20261220-234115-197d8372",
+ "at": "2026-12-20T23:41:15+05:30",
+ "by": "owner",
+ "picked_up": false,
+ "kind": "task",
+ "via": "chat",
+ "to": "data-analyst",
+ "title": "Lesson data export ka source dhoondhein",
+ "text": "Teaching Quality ke liye AzanGuru ke connected systems mein anonymised lesson/drop-off data ka asal source pata karein. Batayein export kaun de sakta hai aur nikaalne ke exact steps kya hain. Naam, phone, email ya koi bhi learner pehchan wali jaankari na maangein. Agar aapke paas access ya source nahi hai, to saaf batayein Owner se kya access/input chahiye.\n\nFounder ke apne shabd (chat): \"जीफ, तुमने किसको भेज दिया है? तुम कह रहे हो टीम को भेज दिया है। कौन टीम? मेरे को भेजा है क्या? ऑनर को।\"",
+ "priority": "normal"
+}
