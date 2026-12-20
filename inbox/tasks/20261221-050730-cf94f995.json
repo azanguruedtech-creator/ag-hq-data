@@ -1,0 +1,12 @@
+{
+ "id": "20261221-050730-cf94f995",
+ "at": "2026-12-21T05:07:30+05:30",
+ "by": "owner",
+ "picked_up": false,
+ "kind": "task",
+ "via": "chat",
+ "to": "seo-blog",
+ "title": "Search Console redirect alert check karein",
+ "text": "Founder ke screenshot mein Google Search Console email alert hai: “New reasons prevent pages in a sitemap from being indexed” — reason “Page with redirect”. Screenshot: /var/www/ag_hq/htdocs/data/up/20261221-0507-88c30b6fe510ecf2.png. Search Console report mein affected URLs aur sitemap check karein; batayein kaunse URLs redirect hain, kya sitemap update chahiye, aur recommended next step kya hai. Koi site change/publish na karein; sirf findings dein.\n\nFounder ke apne shabd (chat): \"ye mail aaya hai zara dekh len ya kal is par baat karenge mujhe Group me yaad dila dena aap zaror\n\nTHE FOUNDER ATTACHED 1 FILE(S) TO THIS MESSAGE:\n1. image \"Screenshot-050612.png\" (254 KB): picture 1 shown to you. On the HQ server: /var/www/ag_hq/htdocs/data/up/20261221-0507-88c30b6fe510ecf2.png\nThe pictures are shown to you with this message: read them (text, numbers, screens, faces, scenes) and act on what they show.\nWhen you give work about these files, put their paths in the brief.\"",
+ "priority": "normal"
+}
