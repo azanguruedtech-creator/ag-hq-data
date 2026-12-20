@@ -1,0 +1,12 @@
+{
+ "id": "20261221-022711-4e1c4ab9",
+ "at": "2026-12-21T02:27:11+05:30",
+ "by": "owner",
+ "picked_up": false,
+ "kind": "task",
+ "via": "chat",
+ "to": "chief-of-staff",
+ "title": "MAC: Social Publisher ka Claude connection setup",
+ "text": "Claude (Mac) ke saath Social Publisher ka connection setup karein, taaki founder ke social posting workflow mein madad mil sake. Founder ne kaha hai ki woh group ya direct chat mein saaf “post kar do” bolkar approval denge. Bina us explicit approval ke koi post publish na ho. Setup ke baad bata dein ki connection kis had tak kaam kar raha hai aur posting ke liye founder ko kya karna hoga.\n\nFounder ke apne shabd (chat): \"हाँ ठीक है, क्लाउड के साथ में कनेक्शन सेटअप कर दो आप, ठीक है। शुरू कर दीजिए। जहां तक बात है कि अप्रूवल जो है, वो मैं बोला करूँगा कि कब करना है, कैसे करना है, मैं यहीं पे ग्रुप में बता दिया करूँगा कि भाई आप पोस्ट कर दो, ठीक है। आप मान लेना ग्रुप में या डायरेक्ट बता दूँगा आपको, सोशल पब्लिशर को, ठीक है ना।\"",
+ "priority": "normal"
+}
