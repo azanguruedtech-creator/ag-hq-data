@@ -1,1 +1,1 @@
-{"generated_at":"2026-12-23T01:10:01+05:30","today":{"day":"2026-12-23","orders":0,"revenue":0,"pending":0,"failed":0,"signups":12},"yesterday":{"day":"2026-12-22","orders":8,"revenue":6625,"pending":24,"failed":2,"signups":434},"last_paid":{"at":"2026-12-22T23:30:15+05:30","amount":949}}
+{"generated_at":"2026-12-23T02:10:01+05:30","today":{"day":"2026-12-23","orders":1,"revenue":949,"pending":0,"failed":0,"signups":28},"yesterday":{"day":"2026-12-22","orders":8,"revenue":6625,"pending":24,"failed":2,"signups":434},"last_paid":{"at":"2026-12-23T01:59:20+05:30","amount":949}}
