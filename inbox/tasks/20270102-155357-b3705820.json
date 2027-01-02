@@ -1,0 +1,12 @@
+{
+ "id": "20270102-155357-b3705820",
+ "at": "2027-01-02T15:53:57+05:30",
+ "by": "owner",
+ "picked_up": false,
+ "kind": "task",
+ "via": "chat",
+ "to": "chief-of-staff",
+ "title": "Sab reports ko readable format mein rakhein",
+ "text": "Founder chahte hain ki Chief aur sabhi desks ki updates aasaan padhne layak hon: chhote sections, saaf headings, alag spacing, aur har baat apni jagah (jaise sales, ads, alerts, agla kadam). Team ko yeh reporting style batayein aur aage ki reports mein lagu karein. Koi data ya nateeja badalna nahi.\n\nFounder ke apne shabd (chat): \"यार, आपका जो तरीका है ना खबर देने का और पूरी बात लिखने का, डेटा एनालिस्ट का या किसी का भी, तो चीफ का भी, तो बोलो न रीडेबल फॉर्मेट में नहीं। ज़रा सा ऐसा दिया करें कि मुझे समझ में आए कि अच्छा अलग-अलग स्पेस देकर के कौन सी क्या बातें अलग-अलग तरीके से, है ना, रीडेबल फॉर्मेट में थोड़ा होनी चाहिए, प्लीज।\"",
+ "priority": "normal"
+}
